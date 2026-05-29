@@ -1,0 +1,358 @@
+
+  /* width < 1200px */
+  @media (992px < width <= 1200px) {
+    .container{
+      width: 85%;
+    }
+    .first-page{
+      height: 80vh;
+    }
+    .chefs .wave-image img{
+      position: relative;
+    }
+    .gallery .content{
+      height: 860px;
+    }
+    footer{
+      height: 82vh;
+    }
+    footer .item{
+      width: 100%;
+      margin-bottom: 20px;
+    }
+    footer #mealify{
+      order: 0;
+    }
+    footer #Touch{
+      order: 1;
+    }
+    footer #mealify, footer #Touch{
+      width: 48%;
+    }
+    #Subscribe {
+      width: 100%;
+      margin-top: 20px;
+      margin-bottom: 20px;
+      order: 2;
+    }
+    #Subscribe .butt{
+      flex-wrap: nowrap;
+    }
+    #Subscribe .butt input{
+      width: 80%;
+    }
+    footer .one li:hover{
+      width: 48.5%;
+    }
+    footer #Touch{
+      margin-left: 0px;
+  }
+  }
+  /* width < 992px */
+  @media (768px < width <= 992px){
+    .container{
+      width: 75%;
+    }
+    .first-page{
+      height: 165vh;
+    }
+    .first-page .content{
+      text-align: center;
+      margin-top: -30px;
+      width: 70%;
+      margin-right: 15%;
+    }
+    .first-page .content p{
+      width: 140%;
+      margin-left: -20%;
+    }
+    .first-page .image{
+      margin: -10px 20px -15px 0px;
+      width: 95%;
+    }
+    .first-page .button .first{
+      width: 40%;
+      margin-left: 18%;
+      border-radius: 100vh;
+    }
+    .first-page .button .second{
+      width: 50%;
+    }
+    .chefs .content{
+      justify-content: start;
+    }
+    .chefs .item{
+      width: 45%;
+      margin-bottom: 35px;
+    }
+    .chefs .wave-image img{
+      position: relative;
+    }
+    .gallery .content{
+      height: 1405px;
+      display: flex;
+      flex-direction: column;
+    }
+    .gallery .inner{
+      width: 45%;
+    }
+    .gallery .inner #one{
+      order: 1;
+    }
+    .gallery .inner #two{
+      order: 6;
+    }
+    .gallery .inner #three{
+      order: 4;
+    }
+    .gallery .inner #FOUR{
+      order: 7;
+    }
+    .gallery .inner #five{
+      order: 2;
+    }
+    .gallery .inner #six{
+      order: 3;
+    }
+    .gallery .inner #seven{
+      order: 5;
+    }
+    .contact .icon .item{
+      width: 45%;
+    }
+    form .butt{
+      gap: 0px;
+    }
+    form .row , .row1-, .row1, .row3{
+      width: 100%;
+      margin-bottom: 15px;
+      border: 2px solid rgb(224, 218, 211);
+    }
+    form .row1-{
+      width: 100%;
+    }
+    .contact button{
+      margin: 30px 0 0;
+      margin-left: -5%;
+    }
+    footer{
+      height: 80vh;
+    }
+    footer .item{
+      width: 100%;
+      margin-bottom: 20px;
+    }
+    footer #mealify{
+      order: 0;
+    }
+    footer #Touch{
+      order: 1;
+    }
+    footer #mealify, footer #Touch{
+      width: 48%;
+    }
+    #Subscribe {
+      width: 100%;
+      margin-top: 20px;
+      margin-bottom: 20px;
+      order: 2;
+    }
+    #Subscribe .butt{
+      flex-wrap: nowrap;
+    }
+    #Subscribe .butt input{
+      width: 75%;
+    }
+    footer .one li:hover{
+      width: 48.5%;
+    }
+    footer #Touch{
+      margin-left: 0px;
+  }
+  }
+  /* width < 768px */
+  @media (576px < width <= 768px) {
+    .container{
+      width: 75%;
+    }
+    .first-page{
+      height: 150vh;
+    }
+    .first-page .content{
+      text-align: center;
+      margin-top: -30px;
+      width: 70%;
+      margin-right: 15%;
+    }
+    .first-page .image{
+      margin: -10px 20px -15px 0px;
+      width: 95%;
+    }
+    .first-page .button{
+      justify-content: center;
+      gap: 20px;
+    }
+    .first-page .button .first{
+      width: 50%;
+      border-radius: 100vh;
+    }
+    .first-page .button .second{
+      width: 50%;
+    }
+    .chefs .item{
+      width: 100%;
+      margin-bottom: 35px;
+    }
+    .chefs .wave-image img{
+      position: relative;
+    }
+    .gallery .content{
+      height: 263rem;
+    }
+    .gallery .inner{
+      width: 100%;
+    }
+    .contact .icon .item{
+      width: 100%;
+    }
+    form .butt{
+      gap: 0px;
+    }
+    form .row , .row1-, .row1, .row3{
+      width: 100%;
+      margin-bottom: 10px;
+      border: 2px solid rgb(224, 218, 211);
+    }
+    form .row1-{
+      width: 100%;
+    }
+    .contact button{
+      margin: 30px 0 0;
+      margin-left: -10%;
+    }
+    footer{
+      height: 107vh;
+    }
+    footer .item{
+      width: 100%;
+      margin-bottom: 20px;
+    }
+    #Subscribe {
+      width: 100%;
+      margin-top: 20px;
+      margin-bottom: 20px;
+    }
+    #Subscribe .butt{
+      flex-wrap: nowrap;
+    }
+    #Subscribe .butt input{
+      width: 70%;
+    }
+    footer .one li:hover{
+      width: 48.5%;
+    }
+    footer #Touch{
+      margin-left: 0px;
+  }
+  }
+  
+  /* width < 576px */
+  @media (width <= 576px) {
+    .container{
+      padding-inline: 15px;
+      width: 90% ;
+    }
+    .first-page{
+      height: 137vh;
+    }
+    .first-page .content{
+      text-align: center;
+      margin-top: -30px;
+      width: 100%;
+    }
+    .first-page .image{
+      margin: -10px 0;
+      width: 100%;
+    }
+    .first-page .button .first{
+      width: 35%;
+      border-radius: 100vh;
+    }
+    .first-page .button .second{
+      width: 40%;
+    }
+    .chefs .item{
+      width: 100%;
+      margin-bottom: 35px;
+    }
+    .chefs .wave-image img{
+      position: relative;
+    }
+    .gallery .content{
+      height: 218rem;
+    }
+    .gallery .inner{
+      width: 100%;
+    }
+    .contact .icon .item{
+      width: 100%;
+    }
+    form .butt{
+      gap: 0px;
+    }
+    form .row , .row1-, .row1, .row3{
+      width: 100%;
+      margin-bottom: 5px;
+      border: 2px solid rgb(224, 218, 211);
+    }
+    form .row1-{
+      width: 100%;
+    }
+    .contact button{
+      margin: 30px 0 0;
+      margin-left: -10%;
+    }
+    footer{
+      height: 120vh;
+    }
+    footer .item{
+      width: 100%;
+      margin-bottom: 20px;
+    }
+    #Subscribe {
+      width: 100%;
+      margin-top: 20px;
+      margin-bottom: 20px;
+    }
+    #Subscribe .butt input{
+      width: 100%;
+    }
+    footer .one li:hover{
+      width: 47%;
+    }
+    footer #Subscribe .butt .but button {
+      margin-top: 10px;
+      width: 100%;
+    }
+    footer #Touch{
+      margin-left: 0px;
+  }
+  }
+  /* width < 400px */
+  @media screen and (max-width: 400px) {
+    .first-page{
+      height: 145vh;
+    }
+    .first-page .button {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .first-page .button .first,.first-page .button .second{
+      width: 60%;
+    }
+    .gallery{
+      height: 2600px;
+    }
+  }

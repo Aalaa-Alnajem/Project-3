@@ -1,0 +1,604 @@
+*{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+.container{
+    width: 90%;
+    margin: 0 auto;
+}
+img{
+    width: 100%;
+    display: block;
+}
+::selection{ 
+    background-color:indianred;
+    color: #f5f5f5; 
+}
+:focus{ 
+    outline: 2px solid #ce1212; 
+    border-color: transparent; 
+}
+/* Start Navbar */
+.nav{
+    font-family: "open sans",system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 25px 5px;
+    width: 100%;
+    z-index: 1000;
+    background-color: white;
+    position: fixed;  
+    box-shadow: 0px 0px 14px 0px #0000001b;
+}
+.nav .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    flex-wrap: wrap;
+}
+.nav h1{
+    font-size: 30px;
+    color: #212529;
+}
+.nav h1::after, footer h1::after{
+    content: '.';
+    color: hsl(0, 84%, 44%);
+}
+.nav .links ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-top: 10px;
+    gap: 30px;
+}
+.nav a{
+    font-size: 17px;
+    font-weight: 600;
+    position: relative;
+    color: #7f7f90;
+    font-family: "Open Sans", sans-serif;
+    transition: all 0.3s;
+}
+.nav a::before{
+    content: '';
+    background-color: #ce1212;
+    position: absolute;
+    top: 25px;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    height: 3px;
+    width: 55px;
+    opacity: 0;
+    transition: all 0.4s;
+}
+.nav a:hover::before{
+    opacity: 1; 
+    left: 2%;  
+}
+.nav a:hover{
+    color: #000000;
+}
+#home{
+    color: #000000;
+} 
+#home::before{
+    content: '';
+    background-color: #ce1212;
+    position: absolute;
+    top: 25px;
+    left: 2%;
+    bottom: 0;
+    right: 0;
+    height: 3px;
+    width: 50px;
+    opacity: 1;
+}
+.dark-mode-toggle {
+    position: fixed;
+    top: 30px;
+    right: 70px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.icon-container {
+    width: 24px;
+    height: 24px;
+    position: relative;
+}
+
+.icon-container i {
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-size: 26px;
+}
+/* End Navbar */
+/* Start first page */
+.first-page{
+    background-color: #eeeeee;
+    padding: 70px 0;
+    height: 100vh;
+}
+.first-page .parent{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.first-page .content{
+    width: 40%;
+}
+.first-page h2{
+    font-family: "Amatic SC", sans-serif;
+    font-size: 65px;
+    color: #37373f;
+    padding-top: 85px;
+    padding-left: 7px;
+    padding-bottom: 20px;
+    line-height: 5.5rem;
+
+}
+.first-page p{
+    color: #4f4f5a;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6rem;
+    font-family: "open sans",system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding-bottom: 20px;
+    padding-left: 7px;
+}
+.first-page .button{
+    display: flex;
+    justify-content: start;
+    flex-wrap: nowrap;
+    gap: 40px;
+}
+.first-page .button .first{
+    background-color: #ce1212;
+    padding: 10px 25px;
+    color: white;
+    font-family: "open sans",system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    border-radius: 0 100vh 100vh;
+    transition: all 0.3s;
+}
+.first-page .button .first:hover{
+    background-color: hsl(0, 90%, 53%);
+}
+.first-page .second{
+    display: flex;
+    align-items: center;
+    transition: all 0.3s;
+
+}
+.first-page .second i{
+    color: #212529;
+    background-color: white;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: #ce1212 solid 3px;
+    transition: all 0.3s;
+}
+.first-page .second a{
+    color: #212529;
+    font-family: "open sans",system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    margin-left: 10px;
+    transition: all;
+}
+.first-page .second:hover a, .first-page .second:hover .fa-solid{
+    color: #ce1212;
+}
+.first-page .image{
+    width: 40%;
+    padding-top: 80px;
+}
+.first-page img{
+    transition: all;
+    filter: drop-shadow(4px 4px 9px #000a);
+}
+.first-page img:hover {
+    animation: shake 1s infinite;
+}
+/* End first-page */
+/* Start CHEFS */
+.chefs{
+    padding: 70px 0;
+}
+.h2{
+    text-align: center;
+    font-family: "Inter", sans-serif;
+    color: #7f7f90;
+    font-size: 14px;
+    font-weight: 400;
+}
+.par {
+    color: #212529;
+    font-family: "Amatic SC", sans-serif;
+    font-size: 50px;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.span{
+    color:#ce1212;
+}
+.chefs .content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.chefs .item{
+    width: 30%;
+    margin: 0 12px;
+    border-radius: 0.5rem;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 3px 3px 15px 0px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s 0.1s;
+}
+.chefs .caption{
+    text-align: center;
+    padding: 10px 25px 25px;
+}
+.chefs .caption h3{
+    font-size: 18.72px;
+    color: #212529;
+    font-weight: bold; 
+    font-family: "Inter", sans-serif;
+    margin: 8px 0 8px;
+}
+.chefs .caption span{
+    color: #7f7f90;
+    font-size: 15px;
+    font-weight: 400;
+    font-family: "open sans",system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.chefs .caption p{
+    color: #7f7f90;
+    font-size: 15px;
+    font-weight: 400;
+    font-family: "open sans",system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-style: italic;
+    margin-top: 8px;
+} 
+.chefs img{
+    position: relative;
+}
+.chefs .icon{
+    position: absolute;
+    top: 5%;
+    left: 110%;
+    font-size: 18px;
+    background-color: #ffffff4d;
+    border-radius: 5px;
+    transition: all 0.5s 0.5s;
+}
+.chefs .icon i{
+    padding: 13px;
+    color:#37373f66;
+    transition: all 0.3s;
+}
+.chefs .icon i:hover{
+    color: rgb(42, 42, 42);
+}
+.chefs .item:hover .icon{
+    left: 85%;
+}
+.chefs .item:hover{
+    transform: scale(1.07, 1.07);
+}
+.chefs .wave-image img{
+    height: 50px;
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    top: 62%;
+}
+/* End CHEFS */
+/* START GALLERY */
+.gallery{
+    padding: 70px 0;
+    background-color: #eeeeee;
+}
+.gallery .content{
+    display: flex;
+    flex-flow: column wrap;
+    gap: 10px; 
+    height: 72.8125rem;
+    width: 100%;
+}
+.gallery .inner{
+    position: relative;
+    overflow: hidden;
+    margin: 5px 0px;
+    width: 31%;
+}
+.gallery .inner img{
+    border: white 5px solid;
+}
+.gallery .caption{
+    position: absolute;
+    top: 120%;
+    bottom: 5px;
+    left: 5px;
+    right: 5px;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.4s;
+}
+.gallery .caption p, .gallery .caption h2{
+    color: #ffffff;
+    font-family: "Inter", sans-serif;
+    padding: 0px 10px;
+    text-align: center;
+}
+.gallery .inner:hover .caption{
+        top: 5px;
+}
+/* end gallery */
+/* Start Contact */
+.contact{
+    padding: 70px 0;
+}
+iframe{
+    width: 100%;
+    height: 350px;
+    margin-bottom: 20px;
+}
+.contact .icon{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.contact .icon .item{
+    width: 48%;
+    margin-right: 15px;
+    background-color: #f5f5f5;
+    margin-bottom: 15px;
+    padding: 25px;
+}
+.contact .item {
+    display: flex;
+    flex-direction: start;
+}
+.contact .item .text{
+    display: flex;
+    flex-flow: column wrap;
+}
+.contact .item i{
+    background-color: #ce1212;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+    padding: 15px 15px;
+    margin-right: 10px;
+}
+.contact .item h3{
+    font-size: 20px;
+    color: #7D7D7D;
+    font-family: "Inter", sans-serif;
+    margin-bottom: 5px;
+}
+.contact .item p,a{
+    color: #212529;
+    font-size: 16px;
+    font-family: "open sans",system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.contact .item span{
+    font-weight: bold;
+}
+form{
+    width: 100%;
+    box-shadow: 3px 3px 15px 0px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-bottom: 25px;
+}
+form .butt{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2px;
+}
+form .row , .row1-, .row1, .row3{
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 15px 12px;
+    font-size: 13px;
+    line-height: 1.4;
+    color: #555;
+    background-image: none;
+    border: 2px solid rgb(224, 218, 211);
+}
+form .row1-, .row1{
+    width: 49.5%;
+}
+form .row3{
+    padding: 15px 12px 120px;
+}
+.contact button{
+    font-size: 15px;
+    color: #ffffff;
+    font-family: "open sans",system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #ce1212;
+    border-radius:100vh;
+    border-style: none;
+    padding: 12px 40px;
+    position: relative;
+    left: 40%;
+    margin-top: 20px;
+}
+.contact button:hover{
+    background-color: hsl(0, 90%, 53%);
+}
+/* End Contact */
+/* Start Footer */
+footer{
+    padding: 40px 0;
+    background-color: #000000;
+    color: #ffffff;
+    font-family: "open sans",system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 16px;
+    height: 50vh;
+}
+footer .container{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+footer .item{
+    width: 25%;
+}
+#Subscribe{
+    width: 47%;
+}
+footer #mealify{
+    display: flex;
+    flex-flow: column wrap;
+}
+footer #mealify .image{
+    display: flex;
+    justify-content: start;
+    flex-wrap: nowrap;
+    gap: 10px;
+}
+footer #mealify .image img{
+    width: 2.5rem;
+    height: 2.5rem;
+}
+footer p{
+    margin: 10px 0 20px 0;
+}
+footer h3{
+    font-family: "Inter", sans-serif;
+    margin-bottom: 10px;
+}
+#social{
+    text-align: center;
+    font-size: 18.72px;
+    font-family: "Inter", sans-serif;
+    margin-bottom: 10px;
+}
+hr{
+    margin-bottom: 20px;
+}
+footer .icon ul {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 5px;
+}
+footer .icon i{
+    font-size: 1.5rem;
+    color: #ffffff;
+}
+#Subscribe .butt{
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-bottom: 25px;
+}
+footer #Subscribe input{
+    width: 80%;
+    padding: 10px;
+}
+footer button{
+    padding: 10px;
+    background-color: #ce1212;
+    border-style: none;
+    font-size: 16px;
+    color: #ffffff;
+    /* margin-bottom: 25px; */
+}
+button:hover{
+    background-color: hsl(0, 90%, 53%);
+}
+footer .one{
+    display: flex;
+    flex-wrap: wrap;
+}
+footer .one li{
+    width: 50%;
+    font-size: 15px;
+    font-weight: 400;
+    padding: 5px;
+    position: relative;
+    transition: all 0.3s;
+}
+footer .one li i{
+    font-size: 12px;
+    margin-right: 5px;
+}
+footer .one li:hover{
+    background-color: #212529;
+    padding: 5px;
+    width: 49%;
+    margin-left: 6px;
+}
+footer .two li{
+    margin: 15px 0;
+    position: relative;
+}
+footer .two i{
+    font-size: 22px;
+    margin-right: 10px;
+}
+footer a{
+    color: white;
+}
+/* End Footer */
+@keyframes shake {
+    0% {
+    transform: translate(1px, 1px) rotate(0deg);
+    }
+    10% {
+    transform: translate(-1px, -2px) rotate(-1deg);
+    }
+    20% {
+    transform: translate(-3px, 0px) rotate(1deg);
+    }
+    30% {
+    transform: translate(3px, 2px) rotate(0deg);
+    }
+    40% {
+    transform: translate(1px, -1px) rotate(1deg);
+    }
+    50% {
+    transform: translate(-1px, 2px) rotate(-1deg);
+    }
+    60% {
+    transform: translate(-3px, 1px) rotate(0deg);
+    }
+    70% {
+    transform: translate(3px, 1px) rotate(-1deg);
+    }
+    80% {
+    transform: translate(-1px, -1px) rotate(1deg);
+    }
+    90% {
+    transform: translate(1px, 2px) rotate(0deg);
+    }
+    100% {
+    transform: translate(1px, -2px) rotate(-1deg);
+    }
+}
+
+
